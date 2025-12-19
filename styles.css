@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 584px;
+    padding: 20px;
+}
+
+/* Logo de Google */
+.logo {
+    font-size: 90px;
+    font-weight: 400;
+    letter-spacing: -5px;
+    margin-bottom: 30px;
+    user-select: none;
+}
+
+.logo-g {
+    color: #4285f4;
+}
+
+.logo-o1 {
+    color: #ea4335;
+}
+
+.logo-o2 {
+    color: #fbbc05;
+}
+
+.logo-g2 {
+    color: #4285f4;
+}
+
+.logo-l {
+    color: #34a853;
+}
+
+.logo-e {
+    color: #ea4335;
+}
+
+/* Barra de búsqueda */
+.search-container {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 584px;
+    height: 44px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    transition: box-shadow 0.2s;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+.search-box:focus-within {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: rgba(223, 225, 229, 0);
+    outline: none;
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    fill: #9aa0a6;
+    margin-right: 13px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #202124;
+    background: transparent;
+    height: 100%;
+}
+
+.mic-icon {
+    width: 24px;
+    height: 24px;
+    margin-left: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Botones */
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.btn {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-family: arial, sans-serif;
+    font-size: 14px;
+    padding: 0 16px;
+    height: 36px;
+    cursor: pointer;
+    transition: all 0.1s;
+    user-select: none;
+}
+
+.btn:hover {
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    color: #202124;
+}
+
+.btn:active {
+    border: 1px solid #4285f4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 70px;
+        margin-bottom: 20px;
+    }
+
+    .search-box {
+        height: 40px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
